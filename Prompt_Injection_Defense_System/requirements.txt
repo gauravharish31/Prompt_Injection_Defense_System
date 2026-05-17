@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+torch
+transformers
+sentence-transformers
+faiss-cpu
+scikit-learn
+datasets
+tqdm
+flask
+jupyter
